@@ -1,0 +1,31 @@
+# ROS2 / colcon build artifacts
+build/
+install/
+log/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# VSCode / CLion / IDE stuff
+.vscode/
+.idea/
+
+# Python cache (nếu bạn có node python sau này)
+__pycache__/
+*.pyc
+
+# Backup / temp
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Generated messages & services (if any)
+msg_gen/
+srv_gen/
+
+# Colcon and ament metadata
+.colcon/
+.ament/
